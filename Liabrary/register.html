@@ -1,0 +1,102 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register</title>
+
+    <link rel="stylesheet" href="register.css">
+    <script src="register.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Register</h1>
+        <p class="subtitle">Create your account</p>
+
+        <p id="error" style="color: red;"></p>
+
+        <form id="form">
+
+            <div class="input-group">
+                <label for="firstname">First Name</label>
+                <input
+                    type="text"
+                    name="firstname"
+                    id="firstname"
+                    placeholder="Enter your First Name"
+                    autocomplete="given-name"
+                    required
+                >
+                <div class="error"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="lastname">Last Name</label>
+                <input
+                    type="text"
+                    name="lastname"
+                    id="lastname"
+                    placeholder="Enter your Last Name"
+                    autocomplete="family-name"
+                    required
+                >
+                <div class="error"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    name="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+                <div class="error"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    name="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="new-password"
+                    required
+                >
+                <div class="error"></div>
+            </div>
+
+            <div class="input-group">
+                <label for="cpassword">Confirm Password</label>
+                <input
+                    type="password"
+                    name="cpassword"
+                    id="cpassword"
+                    placeholder="Confirm your password"
+                    autocomplete="new-password"
+                    required
+                >
+                <div class="error"></div>
+            </div>
+
+            <button type="submit" id="btn">Register</button>
+
+            <p class="login-text">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
